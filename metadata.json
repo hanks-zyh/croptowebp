@@ -1,0 +1,6 @@
+{
+  "name": "CropToWebp",
+  "description": "A client-side image processing workflow to isolate subjects, crop, and compress images to WebP format. Features a sleek, modern interface for a seamless user experience.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
