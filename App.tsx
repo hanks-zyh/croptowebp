@@ -333,11 +333,12 @@ const App: React.FC = () => {
         <div className="min-h-screen text-white flex flex-col justify-between p-4">
             <div className="w-full max-w-4xl mx-auto flex-grow">
                 <header className="text-center mb-10 mt-10">
-                    <h1 className="text-5xl font-extrabold tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-teal-300">ImageFlow Studio</h1>
-                    <p className="mt-3 text-lg text-slate-400">A streamlined workflow to crop & compress your images.</p>
+                    <h1 className="text-5xl font-extrabold tracking-tight ">ImageFlow Studio</h1>
+                    <p className="mt-4 text-lg text-slate-400">A streamlined workflow to crop & compress your images.</p>
                 </header>
                 <main>
                     {renderMainContent()}
+                    <div className="mt-8 w-full flex justify-center text-blue-400"><a href="https://www.remove.bg/" target="_blank" rel="noopener noreferrer">Remove bg</a></div>
                 </main>
             </div>
             
